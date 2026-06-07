@@ -43,3 +43,6 @@ uploads/
 # 如果 .gitignore 在项目根目录，并且这些文件夹在 backend 下：
 # backend/faiss_index/
 # backend/uploads/
+# Build artifacts
+.pnpm-store
+dist
